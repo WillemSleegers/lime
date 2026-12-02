@@ -1572,7 +1572,8 @@ statistics_factors <- factor_levels(statistics_cells)
 # Find required cells that are empty
 statistics_cells |>
   filter(required, is.na(value)) |>
-  select(.row, paper, column)
+  select(.row, paper, column) |>
+  print(n = Inf)
 
 # Find values without statistic_from_paper, which says whether the value was
 # reported, calculated, or estimated
